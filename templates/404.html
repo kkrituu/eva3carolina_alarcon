@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block titulo %}Página no encontrada{% endblock %}
+
+{% block contenido %}
+<div class="tarjeta centrado">
+    <h1>Error 404</h1>
+    <p>La página o el ejercicio solicitado no existe.</p>
+    <a class="volver" href="{{ url_for('index') }}">&larr; Volver al menú</a>
+</div>
+{% endblock %}
